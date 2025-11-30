@@ -1,0 +1,25 @@
+# すべてのテキストファイルを自動判定
+* text=auto
+
+# ---- Line endings ----
+# Rustソースや設定ファイルは LF
+*.rs   text eol=lf
+*.toml text eol=lf
+*.md   text eol=lf
+*.json text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+
+# PowerShell / cmd は CRLF のまま扱う
+*.ps1  text eol=crlf
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+
+# ---- Binary files ----
+*.ttf  binary
+*.exe  binary
+*.dll  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary

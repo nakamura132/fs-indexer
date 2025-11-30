@@ -1,0 +1,32 @@
+# ---- Rust / Cargo ----
+/target/
+/*/target/
+/**/target/
+
+# Cargo.lock はこのリポジトリではコミット推奨なので無視しない
+# （scanner/viewer ともにアプリ寄りのプロジェクトのため）
+
+# Rust backup files
+**/*.rs.bk
+
+# ---- Editor / IDE ----
+.vscode/
+.idea/
+*.swp
+*~
+
+# ---- OS-specific ----
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# ---- Logs / generated data ----
+# スキャナが出力する巨大 NDJSON ログなど
+*.ndjson
+
+# 念のため：一時ファイルなど
+*.tmp
+*.bak
